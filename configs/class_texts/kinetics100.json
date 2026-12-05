@@ -1,0 +1,506 @@
+{
+  "dataset": "kinetics",
+  "prompt_prefix": "a photo of action about ",
+  "classes": [
+    {
+      "label": 0,
+      "name": "air drumming",
+      "split": "train"
+    },
+    {
+      "label": 1,
+      "name": "arm wrestling",
+      "split": "train"
+    },
+    {
+      "label": 2,
+      "name": "beatboxing",
+      "split": "train"
+    },
+    {
+      "label": 3,
+      "name": "biking through snow",
+      "split": "train"
+    },
+    {
+      "label": 4,
+      "name": "blowing glass",
+      "split": "train"
+    },
+    {
+      "label": 5,
+      "name": "blowing out candles",
+      "split": "train"
+    },
+    {
+      "label": 6,
+      "name": "bowling",
+      "split": "train"
+    },
+    {
+      "label": 7,
+      "name": "breakdancing",
+      "split": "train"
+    },
+    {
+      "label": 8,
+      "name": "bungee jumping",
+      "split": "train"
+    },
+    {
+      "label": 9,
+      "name": "catching or throwing baseball",
+      "split": "train"
+    },
+    {
+      "label": 10,
+      "name": "cheerleading",
+      "split": "train"
+    },
+    {
+      "label": 11,
+      "name": "cleaning floor",
+      "split": "train"
+    },
+    {
+      "label": 12,
+      "name": "contact juggling",
+      "split": "train"
+    },
+    {
+      "label": 13,
+      "name": "cooking chicken",
+      "split": "train"
+    },
+    {
+      "label": 14,
+      "name": "country line dancing",
+      "split": "train"
+    },
+    {
+      "label": 15,
+      "name": "curling hair",
+      "split": "train"
+    },
+    {
+      "label": 16,
+      "name": "deadlifting",
+      "split": "train"
+    },
+    {
+      "label": 17,
+      "name": "doing nails",
+      "split": "train"
+    },
+    {
+      "label": 18,
+      "name": "dribbling basketball",
+      "split": "train"
+    },
+    {
+      "label": 19,
+      "name": "driving tractor",
+      "split": "train"
+    },
+    {
+      "label": 20,
+      "name": "drop kicking",
+      "split": "train"
+    },
+    {
+      "label": 21,
+      "name": "dying hair",
+      "split": "train"
+    },
+    {
+      "label": 22,
+      "name": "eating burger",
+      "split": "train"
+    },
+    {
+      "label": 23,
+      "name": "feeding birds",
+      "split": "train"
+    },
+    {
+      "label": 24,
+      "name": "giving or receiving award",
+      "split": "train"
+    },
+    {
+      "label": 25,
+      "name": "hopscotch",
+      "split": "train"
+    },
+    {
+      "label": 26,
+      "name": "jetskiing",
+      "split": "train"
+    },
+    {
+      "label": 27,
+      "name": "jumping into pool",
+      "split": "train"
+    },
+    {
+      "label": 28,
+      "name": "laughing",
+      "split": "train"
+    },
+    {
+      "label": 29,
+      "name": "making snowman",
+      "split": "train"
+    },
+    {
+      "label": 30,
+      "name": "massaging back",
+      "split": "train"
+    },
+    {
+      "label": 31,
+      "name": "mowing lawn",
+      "split": "train"
+    },
+    {
+      "label": 32,
+      "name": "opening bottle",
+      "split": "train"
+    },
+    {
+      "label": 33,
+      "name": "playing accordion",
+      "split": "train"
+    },
+    {
+      "label": 34,
+      "name": "playing badminton",
+      "split": "train"
+    },
+    {
+      "label": 35,
+      "name": "playing basketball",
+      "split": "train"
+    },
+    {
+      "label": 36,
+      "name": "playing didgeridoo",
+      "split": "train"
+    },
+    {
+      "label": 37,
+      "name": "playing ice hockey",
+      "split": "train"
+    },
+    {
+      "label": 38,
+      "name": "playing keyboard",
+      "split": "train"
+    },
+    {
+      "label": 39,
+      "name": "playing ukulele",
+      "split": "train"
+    },
+    {
+      "label": 40,
+      "name": "playing xylophone",
+      "split": "train"
+    },
+    {
+      "label": 41,
+      "name": "presenting weather forecast",
+      "split": "train"
+    },
+    {
+      "label": 42,
+      "name": "punching bag",
+      "split": "train"
+    },
+    {
+      "label": 43,
+      "name": "pushing cart",
+      "split": "train"
+    },
+    {
+      "label": 44,
+      "name": "reading book",
+      "split": "train"
+    },
+    {
+      "label": 45,
+      "name": "riding unicycle",
+      "split": "train"
+    },
+    {
+      "label": 46,
+      "name": "shaking head",
+      "split": "train"
+    },
+    {
+      "label": 47,
+      "name": "sharpening pencil",
+      "split": "train"
+    },
+    {
+      "label": 48,
+      "name": "shaving head",
+      "split": "train"
+    },
+    {
+      "label": 49,
+      "name": "shot put",
+      "split": "train"
+    },
+    {
+      "label": 50,
+      "name": "shuffling cards",
+      "split": "train"
+    },
+    {
+      "label": 51,
+      "name": "slacklining",
+      "split": "train"
+    },
+    {
+      "label": 52,
+      "name": "sled dog racing",
+      "split": "train"
+    },
+    {
+      "label": 53,
+      "name": "snowboarding",
+      "split": "train"
+    },
+    {
+      "label": 54,
+      "name": "somersaulting",
+      "split": "train"
+    },
+    {
+      "label": 55,
+      "name": "squat",
+      "split": "train"
+    },
+    {
+      "label": 56,
+      "name": "surfing crowd",
+      "split": "train"
+    },
+    {
+      "label": 57,
+      "name": "trapezing",
+      "split": "train"
+    },
+    {
+      "label": 58,
+      "name": "using computer",
+      "split": "train"
+    },
+    {
+      "label": 59,
+      "name": "washing dishes",
+      "split": "train"
+    },
+    {
+      "label": 60,
+      "name": "washing hands",
+      "split": "train"
+    },
+    {
+      "label": 61,
+      "name": "water skiing",
+      "split": "train"
+    },
+    {
+      "label": 62,
+      "name": "waxing legs",
+      "split": "train"
+    },
+    {
+      "label": 63,
+      "name": "weaving basket",
+      "split": "train"
+    },
+    {
+      "label": 64,
+      "name": "baking cookies",
+      "split": "val"
+    },
+    {
+      "label": 65,
+      "name": "crossing river",
+      "split": "val"
+    },
+    {
+      "label": 66,
+      "name": "dunking basketball",
+      "split": "val"
+    },
+    {
+      "label": 67,
+      "name": "feeding fish",
+      "split": "val"
+    },
+    {
+      "label": 68,
+      "name": "flying kite",
+      "split": "val"
+    },
+    {
+      "label": 69,
+      "name": "high kick",
+      "split": "val"
+    },
+    {
+      "label": 70,
+      "name": "javelin throw",
+      "split": "val"
+    },
+    {
+      "label": 71,
+      "name": "playing trombone",
+      "split": "val"
+    },
+    {
+      "label": 72,
+      "name": "scuba diving",
+      "split": "val"
+    },
+    {
+      "label": 73,
+      "name": "skateboarding",
+      "split": "val"
+    },
+    {
+      "label": 74,
+      "name": "ski jumping",
+      "split": "val"
+    },
+    {
+      "label": 75,
+      "name": "trimming or shaving beard",
+      "split": "val"
+    },
+    {
+      "label": 76,
+      "name": "blasting sand",
+      "split": "test"
+    },
+    {
+      "label": 77,
+      "name": "busking",
+      "split": "test"
+    },
+    {
+      "label": 78,
+      "name": "cutting watermelon",
+      "split": "test"
+    },
+    {
+      "label": 79,
+      "name": "dancing ballet",
+      "split": "test"
+    },
+    {
+      "label": 80,
+      "name": "dancing charleston",
+      "split": "test"
+    },
+    {
+      "label": 81,
+      "name": "dancing macarena",
+      "split": "test"
+    },
+    {
+      "label": 82,
+      "name": "diving cliff",
+      "split": "test"
+    },
+    {
+      "label": 83,
+      "name": "filling eyebrows",
+      "split": "test"
+    },
+    {
+      "label": 84,
+      "name": "folding paper",
+      "split": "test"
+    },
+    {
+      "label": 85,
+      "name": "hula hooping",
+      "split": "test"
+    },
+    {
+      "label": 86,
+      "name": "hurling (sport)",
+      "split": "test"
+    },
+    {
+      "label": 87,
+      "name": "ice skating",
+      "split": "test"
+    },
+    {
+      "label": 88,
+      "name": "paragliding",
+      "split": "test"
+    },
+    {
+      "label": 89,
+      "name": "playing drums",
+      "split": "test"
+    },
+    {
+      "label": 90,
+      "name": "playing monopoly",
+      "split": "test"
+    },
+    {
+      "label": 91,
+      "name": "playing trumpet",
+      "split": "test"
+    },
+    {
+      "label": 92,
+      "name": "pushing car",
+      "split": "test"
+    },
+    {
+      "label": 93,
+      "name": "riding elephant",
+      "split": "test"
+    },
+    {
+      "label": 94,
+      "name": "shearing sheep",
+      "split": "test"
+    },
+    {
+      "label": 95,
+      "name": "side kick",
+      "split": "test"
+    },
+    {
+      "label": 96,
+      "name": "stretching arm",
+      "split": "test"
+    },
+    {
+      "label": 97,
+      "name": "tap dancing",
+      "split": "test"
+    },
+    {
+      "label": 98,
+      "name": "throwing axe",
+      "split": "test"
+    },
+    {
+      "label": 99,
+      "name": "unboxing",
+      "split": "test"
+    }
+  ]
+}

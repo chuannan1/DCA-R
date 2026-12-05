@@ -1,0 +1,8 @@
+# Install a matching PyTorch/torchvision build for your CUDA runtime first.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26,<3
+Pillow>=9
+einops>=0.6
+# This is OpenAI CLIP; the unrelated PyPI package named "clip" is not suitable.
+git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6

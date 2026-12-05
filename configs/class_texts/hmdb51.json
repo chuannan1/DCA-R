@@ -1,0 +1,261 @@
+{
+  "dataset": "hmdb51",
+  "prompt_prefix": "a photo of action about ",
+  "classes": [
+    {
+      "label": 0,
+      "name": "brush_hair",
+      "split": "train"
+    },
+    {
+      "label": 1,
+      "name": "catch",
+      "split": "train"
+    },
+    {
+      "label": 2,
+      "name": "chew",
+      "split": "train"
+    },
+    {
+      "label": 3,
+      "name": "clap",
+      "split": "train"
+    },
+    {
+      "label": 4,
+      "name": "climb",
+      "split": "train"
+    },
+    {
+      "label": 5,
+      "name": "climb_stairs",
+      "split": "train"
+    },
+    {
+      "label": 6,
+      "name": "dive",
+      "split": "train"
+    },
+    {
+      "label": 7,
+      "name": "draw_sword",
+      "split": "train"
+    },
+    {
+      "label": 8,
+      "name": "dribble",
+      "split": "train"
+    },
+    {
+      "label": 9,
+      "name": "drink",
+      "split": "train"
+    },
+    {
+      "label": 10,
+      "name": "fall_floor",
+      "split": "train"
+    },
+    {
+      "label": 11,
+      "name": "flic_flac",
+      "split": "train"
+    },
+    {
+      "label": 12,
+      "name": "handstand",
+      "split": "train"
+    },
+    {
+      "label": 13,
+      "name": "hug",
+      "split": "train"
+    },
+    {
+      "label": 14,
+      "name": "jump",
+      "split": "train"
+    },
+    {
+      "label": 15,
+      "name": "kiss",
+      "split": "train"
+    },
+    {
+      "label": 16,
+      "name": "pullup",
+      "split": "train"
+    },
+    {
+      "label": 17,
+      "name": "punch",
+      "split": "train"
+    },
+    {
+      "label": 18,
+      "name": "push",
+      "split": "train"
+    },
+    {
+      "label": 19,
+      "name": "ride_bike",
+      "split": "train"
+    },
+    {
+      "label": 20,
+      "name": "ride_horse",
+      "split": "train"
+    },
+    {
+      "label": 21,
+      "name": "shake_hands",
+      "split": "train"
+    },
+    {
+      "label": 22,
+      "name": "shoot_bow",
+      "split": "train"
+    },
+    {
+      "label": 23,
+      "name": "situp",
+      "split": "train"
+    },
+    {
+      "label": 24,
+      "name": "stand",
+      "split": "train"
+    },
+    {
+      "label": 25,
+      "name": "sword",
+      "split": "train"
+    },
+    {
+      "label": 26,
+      "name": "sword_exercise",
+      "split": "train"
+    },
+    {
+      "label": 27,
+      "name": "throw",
+      "split": "train"
+    },
+    {
+      "label": 28,
+      "name": "turn",
+      "split": "train"
+    },
+    {
+      "label": 29,
+      "name": "walk",
+      "split": "train"
+    },
+    {
+      "label": 30,
+      "name": "wave",
+      "split": "train"
+    },
+    {
+      "label": 31,
+      "name": "cartwheel",
+      "split": "val"
+    },
+    {
+      "label": 32,
+      "name": "eat",
+      "split": "val"
+    },
+    {
+      "label": 33,
+      "name": "golf",
+      "split": "val"
+    },
+    {
+      "label": 34,
+      "name": "hit",
+      "split": "val"
+    },
+    {
+      "label": 35,
+      "name": "laugh",
+      "split": "val"
+    },
+    {
+      "label": 36,
+      "name": "shoot_ball",
+      "split": "val"
+    },
+    {
+      "label": 37,
+      "name": "shoot_gun",
+      "split": "val"
+    },
+    {
+      "label": 38,
+      "name": "smile",
+      "split": "val"
+    },
+    {
+      "label": 39,
+      "name": "somersault",
+      "split": "val"
+    },
+    {
+      "label": 40,
+      "name": "swing_baseball",
+      "split": "val"
+    },
+    {
+      "label": 41,
+      "name": "fencing",
+      "split": "test"
+    },
+    {
+      "label": 42,
+      "name": "kick",
+      "split": "test"
+    },
+    {
+      "label": 43,
+      "name": "kick_ball",
+      "split": "test"
+    },
+    {
+      "label": 44,
+      "name": "pick",
+      "split": "test"
+    },
+    {
+      "label": 45,
+      "name": "pour",
+      "split": "test"
+    },
+    {
+      "label": 46,
+      "name": "pushup",
+      "split": "test"
+    },
+    {
+      "label": 47,
+      "name": "run",
+      "split": "test"
+    },
+    {
+      "label": 48,
+      "name": "sit",
+      "split": "test"
+    },
+    {
+      "label": 49,
+      "name": "smoke",
+      "split": "test"
+    },
+    {
+      "label": 50,
+      "name": "talk",
+      "split": "test"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# Local dependencies, data and generated run products
+.vendor/
+data/
+outputs/
+checkpoints/
+logs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.zip
+*.log
+*.jsonl
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local machine and agent settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.claude/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,77 @@
+{
+  "version": "dcar-public-v2",
+  "name": "kinetics100_e10_n200_l2_standard_5shot",
+  "protocol": {
+    "dataset": "kinetics",
+    "n_way": 5,
+    "n_shot": 5,
+    "n_query": 1,
+    "frames": 8,
+    "image_size": 224,
+    "num_gpus": 3
+  },
+  "model": {
+    "visual_adapter_layers": 2,
+    "memory_mode": "standard"
+  },
+  "training": {
+    "epochs": 10,
+    "episodes_per_epoch": 200,
+    "val_episodes": 1000,
+    "lr": 0.001,
+    "momentum": 0.0,
+    "weight_decay": 0.0
+  },
+  "evaluation": {
+    "episodes": 10000,
+    "seed": 42,
+    "primary_readout": "fixed"
+  },
+  "transport": {
+    "epsilon": 0.01,
+    "mass_relaxation": 1.0,
+    "max_iter": 30,
+    "drift_mu": 0.3,
+    "order_iters": 2,
+    "shot_aggregation": "feature"
+  },
+  "intervention": {
+    "blocks": [
+      10,
+      11
+    ],
+    "frames": 8,
+    "spatial_tokens": 197
+  },
+  "readout": {
+    "branches": [
+      "FRAME_DELTA",
+      "TIRM"
+    ],
+    "logit_scale": 64.0,
+    "beta": [
+      0.10967549272026773,
+      0.18066331023943102
+    ],
+    "scale": [
+      0.04461339877276888,
+      0.0810974262896642
+    ],
+    "energy_ridge": [
+      0.0028247704694451398,
+      1.922206707329706e-06
+    ]
+  },
+  "data": {
+    "class_texts": "../class_texts/kinetics100.json",
+    "split_classes": {
+      "train": 64,
+      "val": 12,
+      "test": 24
+    },
+    "image_template": "img_{:05d}.jpg"
+  },
+  "reproducibility": {
+    "default_training_seed": 42
+  }
+}

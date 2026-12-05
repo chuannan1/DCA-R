@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/bedman367/Task-Adapter",
+  "commit": "04d755d091df61fd3a6b7a94bbc41edc5cf9548c",
+  "files": {
+    "models.py": "59c03864f0ce1028533e3eeff5c005c614652b4974f81a69f7b6434114a692bf",
+    "module_adapter.py": "8bbc46b8b36c7fd1705fd8d2a293b368f7d3e88e71bc9a5496483634f5ac78f5",
+    "utils.py": "4d81a0e7292df817e3ad1821b7ea5e5a4300d0094bc2f750670ee8350bada6eb"
+  }
+}

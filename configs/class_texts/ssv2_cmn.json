@@ -1,0 +1,506 @@
+{
+  "dataset": "somethingcmn",
+  "prompt_prefix": "a photo of action about ",
+  "classes": [
+    {
+      "label": 0,
+      "name": "Pouring something into something",
+      "split": "train"
+    },
+    {
+      "label": 1,
+      "name": "Poking a stack of something without the stack collapsing",
+      "split": "train"
+    },
+    {
+      "label": 2,
+      "name": "Pretending to poke something",
+      "split": "train"
+    },
+    {
+      "label": 3,
+      "name": "Lifting up one end of something without letting it drop down",
+      "split": "train"
+    },
+    {
+      "label": 4,
+      "name": "Moving part of something",
+      "split": "train"
+    },
+    {
+      "label": 5,
+      "name": "Moving something and something away from each other",
+      "split": "train"
+    },
+    {
+      "label": 6,
+      "name": "Removing something, revealing something behind",
+      "split": "train"
+    },
+    {
+      "label": 7,
+      "name": "Plugging something into something",
+      "split": "train"
+    },
+    {
+      "label": 8,
+      "name": "Tipping something with something in it over, so something in it falls out",
+      "split": "train"
+    },
+    {
+      "label": 9,
+      "name": "Stacking number of something",
+      "split": "train"
+    },
+    {
+      "label": 10,
+      "name": "Putting something onto a slanted surface but it doesn't glide down",
+      "split": "train"
+    },
+    {
+      "label": 11,
+      "name": "Moving something across a surface until it falls down",
+      "split": "train"
+    },
+    {
+      "label": 12,
+      "name": "Throwing something in the air and catching it",
+      "split": "train"
+    },
+    {
+      "label": 13,
+      "name": "Putting something that cannot actually stand upright upright on the table, so it falls on its side",
+      "split": "train"
+    },
+    {
+      "label": 14,
+      "name": "Holding something next to something",
+      "split": "train"
+    },
+    {
+      "label": 15,
+      "name": "Pretending to put something underneath something",
+      "split": "train"
+    },
+    {
+      "label": 16,
+      "name": "Poking something so lightly that it doesn't or almost doesn't move",
+      "split": "train"
+    },
+    {
+      "label": 17,
+      "name": "Approaching something with your camera",
+      "split": "train"
+    },
+    {
+      "label": 18,
+      "name": "Poking something so that it spins around",
+      "split": "train"
+    },
+    {
+      "label": 19,
+      "name": "Pushing something so that it falls off the table",
+      "split": "train"
+    },
+    {
+      "label": 20,
+      "name": "Spilling something next to something",
+      "split": "train"
+    },
+    {
+      "label": 21,
+      "name": "Pretending or trying and failing to twist something",
+      "split": "train"
+    },
+    {
+      "label": 22,
+      "name": "Pulling two ends of something so that it separates into two pieces",
+      "split": "train"
+    },
+    {
+      "label": 23,
+      "name": "Lifting up one end of something, then letting it drop down",
+      "split": "train"
+    },
+    {
+      "label": 24,
+      "name": "Tilting something with something on it slightly so it doesn't fall down",
+      "split": "train"
+    },
+    {
+      "label": 25,
+      "name": "Spreading something onto something",
+      "split": "train"
+    },
+    {
+      "label": 26,
+      "name": "Touching (without moving) part of something",
+      "split": "train"
+    },
+    {
+      "label": 27,
+      "name": "Turning the camera left while filming something",
+      "split": "train"
+    },
+    {
+      "label": 28,
+      "name": "Pushing something so that it slightly moves",
+      "split": "train"
+    },
+    {
+      "label": 29,
+      "name": "Uncovering something",
+      "split": "train"
+    },
+    {
+      "label": 30,
+      "name": "Moving something across a surface without it falling down",
+      "split": "train"
+    },
+    {
+      "label": 31,
+      "name": "Putting something behind something",
+      "split": "train"
+    },
+    {
+      "label": 32,
+      "name": "Attaching something to something",
+      "split": "train"
+    },
+    {
+      "label": 33,
+      "name": "Pulling something onto something",
+      "split": "train"
+    },
+    {
+      "label": 34,
+      "name": "Burying something in something",
+      "split": "train"
+    },
+    {
+      "label": 35,
+      "name": "Putting number of something onto something",
+      "split": "train"
+    },
+    {
+      "label": 36,
+      "name": "Letting something roll along a flat surface",
+      "split": "train"
+    },
+    {
+      "label": 37,
+      "name": "Bending something until it breaks",
+      "split": "train"
+    },
+    {
+      "label": 38,
+      "name": "Showing something behind something",
+      "split": "train"
+    },
+    {
+      "label": 39,
+      "name": "Pretending to open something without actually opening it",
+      "split": "train"
+    },
+    {
+      "label": 40,
+      "name": "Pretending to put something onto something",
+      "split": "train"
+    },
+    {
+      "label": 41,
+      "name": "Moving away from something with your camera",
+      "split": "train"
+    },
+    {
+      "label": 42,
+      "name": "Wiping something off of something",
+      "split": "train"
+    },
+    {
+      "label": 43,
+      "name": "Pretending to spread air onto something",
+      "split": "train"
+    },
+    {
+      "label": 44,
+      "name": "Holding something over something",
+      "split": "train"
+    },
+    {
+      "label": 45,
+      "name": "Pretending or failing to wipe something off of something",
+      "split": "train"
+    },
+    {
+      "label": 46,
+      "name": "Pretending to put something on a surface",
+      "split": "train"
+    },
+    {
+      "label": 47,
+      "name": "Moving something and something so they collide with each other",
+      "split": "train"
+    },
+    {
+      "label": 48,
+      "name": "Pretending to turn something upside down",
+      "split": "train"
+    },
+    {
+      "label": 49,
+      "name": "Showing something to the camera",
+      "split": "train"
+    },
+    {
+      "label": 50,
+      "name": "Dropping something onto something",
+      "split": "train"
+    },
+    {
+      "label": 51,
+      "name": "Pushing something so that it almost falls off but doesn't",
+      "split": "train"
+    },
+    {
+      "label": 52,
+      "name": "Piling something up",
+      "split": "train"
+    },
+    {
+      "label": 53,
+      "name": "Taking one of many similar things on the table",
+      "split": "train"
+    },
+    {
+      "label": 54,
+      "name": "Putting something in front of something",
+      "split": "train"
+    },
+    {
+      "label": 55,
+      "name": "Laying something on the table on its side, not upright",
+      "split": "train"
+    },
+    {
+      "label": 56,
+      "name": "Lifting a surface with something on it until it starts sliding down",
+      "split": "train"
+    },
+    {
+      "label": 57,
+      "name": "Poking something so it slightly moves",
+      "split": "train"
+    },
+    {
+      "label": 58,
+      "name": "Putting something into something",
+      "split": "train"
+    },
+    {
+      "label": 59,
+      "name": "Pulling something from right to left",
+      "split": "train"
+    },
+    {
+      "label": 60,
+      "name": "Showing that something is empty",
+      "split": "train"
+    },
+    {
+      "label": 61,
+      "name": "Spilling something behind something",
+      "split": "train"
+    },
+    {
+      "label": 62,
+      "name": "Letting something roll down a slanted surface",
+      "split": "train"
+    },
+    {
+      "label": 63,
+      "name": "Holding something behind something",
+      "split": "train"
+    },
+    {
+      "label": 64,
+      "name": "Lifting something up completely without letting it drop down",
+      "split": "val"
+    },
+    {
+      "label": 65,
+      "name": "Pouring something into something until it overflows",
+      "split": "val"
+    },
+    {
+      "label": 66,
+      "name": "Putting something, something and something on the table",
+      "split": "val"
+    },
+    {
+      "label": 67,
+      "name": "Trying to bend something unbendable so nothing happens",
+      "split": "val"
+    },
+    {
+      "label": 68,
+      "name": "Pouring something out of something",
+      "split": "val"
+    },
+    {
+      "label": 69,
+      "name": "Throwing something onto a surface",
+      "split": "val"
+    },
+    {
+      "label": 70,
+      "name": "Putting something onto something else that cannot support it so it falls down",
+      "split": "val"
+    },
+    {
+      "label": 71,
+      "name": "Pretending to pour something out of something, but something is empty",
+      "split": "val"
+    },
+    {
+      "label": 72,
+      "name": "Pulling something out of something",
+      "split": "val"
+    },
+    {
+      "label": 73,
+      "name": "Holding something in front of something",
+      "split": "val"
+    },
+    {
+      "label": 74,
+      "name": "Tilting something with something on it until it falls off",
+      "split": "val"
+    },
+    {
+      "label": 75,
+      "name": "Moving something away from the camera",
+      "split": "val"
+    },
+    {
+      "label": 76,
+      "name": "Twisting (wringing) something wet until water comes out",
+      "split": "test"
+    },
+    {
+      "label": 77,
+      "name": "Poking a hole into something soft",
+      "split": "test"
+    },
+    {
+      "label": 78,
+      "name": "Pretending to take something from somewhere",
+      "split": "test"
+    },
+    {
+      "label": 79,
+      "name": "Putting something upright on the table",
+      "split": "test"
+    },
+    {
+      "label": 80,
+      "name": "Poking a hole into some substance",
+      "split": "test"
+    },
+    {
+      "label": 81,
+      "name": "Rolling something on a flat surface",
+      "split": "test"
+    },
+    {
+      "label": 82,
+      "name": "Poking a stack of something so the stack collapses",
+      "split": "test"
+    },
+    {
+      "label": 83,
+      "name": "Twisting something",
+      "split": "test"
+    },
+    {
+      "label": 84,
+      "name": "Something falling like a feather or paper",
+      "split": "test"
+    },
+    {
+      "label": 85,
+      "name": "Putting something on the edge of something so it is not supported and falls down",
+      "split": "test"
+    },
+    {
+      "label": 86,
+      "name": "Pushing something off of something",
+      "split": "test"
+    },
+    {
+      "label": 87,
+      "name": "Dropping something into something",
+      "split": "test"
+    },
+    {
+      "label": 88,
+      "name": "Letting something roll up a slanted surface, so it rolls back down",
+      "split": "test"
+    },
+    {
+      "label": 89,
+      "name": "Pushing something with something",
+      "split": "test"
+    },
+    {
+      "label": 90,
+      "name": "Opening something",
+      "split": "test"
+    },
+    {
+      "label": 91,
+      "name": "Putting something on a surface",
+      "split": "test"
+    },
+    {
+      "label": 92,
+      "name": "Taking something out of something",
+      "split": "test"
+    },
+    {
+      "label": 93,
+      "name": "Spinning something that quickly stops spinning",
+      "split": "test"
+    },
+    {
+      "label": 94,
+      "name": "Unfolding something",
+      "split": "test"
+    },
+    {
+      "label": 95,
+      "name": "Moving something towards the camera",
+      "split": "test"
+    },
+    {
+      "label": 96,
+      "name": "Putting something next to something",
+      "split": "test"
+    },
+    {
+      "label": 97,
+      "name": "Scooping something up with something",
+      "split": "test"
+    },
+    {
+      "label": 98,
+      "name": "Squeezing something",
+      "split": "test"
+    },
+    {
+      "label": 99,
+      "name": "Failing to put something into something because something does not fit",
+      "split": "test"
+    }
+  ]
+}

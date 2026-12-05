@@ -1,0 +1,511 @@
+{
+  "dataset": "ucf101",
+  "prompt_prefix": "a photo of action about ",
+  "classes": [
+    {
+      "label": 0,
+      "name": "ApplyEyeMakeup",
+      "split": "train"
+    },
+    {
+      "label": 1,
+      "name": "Archery",
+      "split": "train"
+    },
+    {
+      "label": 2,
+      "name": "BabyCrawling",
+      "split": "train"
+    },
+    {
+      "label": 3,
+      "name": "BalanceBeam",
+      "split": "train"
+    },
+    {
+      "label": 4,
+      "name": "BandMarching",
+      "split": "train"
+    },
+    {
+      "label": 5,
+      "name": "BaseballPitch",
+      "split": "train"
+    },
+    {
+      "label": 6,
+      "name": "Basketball",
+      "split": "train"
+    },
+    {
+      "label": 7,
+      "name": "BasketballDunk",
+      "split": "train"
+    },
+    {
+      "label": 8,
+      "name": "BenchPress",
+      "split": "train"
+    },
+    {
+      "label": 9,
+      "name": "Biking",
+      "split": "train"
+    },
+    {
+      "label": 10,
+      "name": "Billiards",
+      "split": "train"
+    },
+    {
+      "label": 11,
+      "name": "BlowDryHair",
+      "split": "train"
+    },
+    {
+      "label": 12,
+      "name": "BodyWeightSquats",
+      "split": "train"
+    },
+    {
+      "label": 13,
+      "name": "Bowling",
+      "split": "train"
+    },
+    {
+      "label": 14,
+      "name": "BoxingPunchingBag",
+      "split": "train"
+    },
+    {
+      "label": 15,
+      "name": "BoxingSpeedBag",
+      "split": "train"
+    },
+    {
+      "label": 16,
+      "name": "BreastStroke",
+      "split": "train"
+    },
+    {
+      "label": 17,
+      "name": "BrushingTeeth",
+      "split": "train"
+    },
+    {
+      "label": 18,
+      "name": "CricketBowling",
+      "split": "train"
+    },
+    {
+      "label": 19,
+      "name": "Drumming",
+      "split": "train"
+    },
+    {
+      "label": 20,
+      "name": "Fencing",
+      "split": "train"
+    },
+    {
+      "label": 21,
+      "name": "FieldHockeyPenalty",
+      "split": "train"
+    },
+    {
+      "label": 22,
+      "name": "FrisbeeCatch",
+      "split": "train"
+    },
+    {
+      "label": 23,
+      "name": "FrontCrawl",
+      "split": "train"
+    },
+    {
+      "label": 24,
+      "name": "Haircut",
+      "split": "train"
+    },
+    {
+      "label": 25,
+      "name": "Hammering",
+      "split": "train"
+    },
+    {
+      "label": 26,
+      "name": "HeadMassage",
+      "split": "train"
+    },
+    {
+      "label": 27,
+      "name": "HulaHoop",
+      "split": "train"
+    },
+    {
+      "label": 28,
+      "name": "JavelinThrow",
+      "split": "train"
+    },
+    {
+      "label": 29,
+      "name": "JugglingBalls",
+      "split": "train"
+    },
+    {
+      "label": 30,
+      "name": "JumpingJack",
+      "split": "train"
+    },
+    {
+      "label": 31,
+      "name": "Kayaking",
+      "split": "train"
+    },
+    {
+      "label": 32,
+      "name": "Knitting",
+      "split": "train"
+    },
+    {
+      "label": 33,
+      "name": "LongJump",
+      "split": "train"
+    },
+    {
+      "label": 34,
+      "name": "Lunges",
+      "split": "train"
+    },
+    {
+      "label": 35,
+      "name": "MilitaryParade",
+      "split": "train"
+    },
+    {
+      "label": 36,
+      "name": "Mixing",
+      "split": "train"
+    },
+    {
+      "label": 37,
+      "name": "MoppingFloor",
+      "split": "train"
+    },
+    {
+      "label": 38,
+      "name": "Nunchucks",
+      "split": "train"
+    },
+    {
+      "label": 39,
+      "name": "ParallelBars",
+      "split": "train"
+    },
+    {
+      "label": 40,
+      "name": "PizzaTossing",
+      "split": "train"
+    },
+    {
+      "label": 41,
+      "name": "PlayingCello",
+      "split": "train"
+    },
+    {
+      "label": 42,
+      "name": "PlayingDhol",
+      "split": "train"
+    },
+    {
+      "label": 43,
+      "name": "PlayingFlute",
+      "split": "train"
+    },
+    {
+      "label": 44,
+      "name": "PlayingPiano",
+      "split": "train"
+    },
+    {
+      "label": 45,
+      "name": "PlayingSitar",
+      "split": "train"
+    },
+    {
+      "label": 46,
+      "name": "PlayingTabla",
+      "split": "train"
+    },
+    {
+      "label": 47,
+      "name": "PlayingViolin",
+      "split": "train"
+    },
+    {
+      "label": 48,
+      "name": "PoleVault",
+      "split": "train"
+    },
+    {
+      "label": 49,
+      "name": "PullUps",
+      "split": "train"
+    },
+    {
+      "label": 50,
+      "name": "PushUps",
+      "split": "train"
+    },
+    {
+      "label": 51,
+      "name": "Rafting",
+      "split": "train"
+    },
+    {
+      "label": 52,
+      "name": "RopeClimbing",
+      "split": "train"
+    },
+    {
+      "label": 53,
+      "name": "Rowing",
+      "split": "train"
+    },
+    {
+      "label": 54,
+      "name": "ShavingBeard",
+      "split": "train"
+    },
+    {
+      "label": 55,
+      "name": "Skijet",
+      "split": "train"
+    },
+    {
+      "label": 56,
+      "name": "SoccerJuggling",
+      "split": "train"
+    },
+    {
+      "label": 57,
+      "name": "SoccerPenalty",
+      "split": "train"
+    },
+    {
+      "label": 58,
+      "name": "SumoWrestling",
+      "split": "train"
+    },
+    {
+      "label": 59,
+      "name": "Swing",
+      "split": "train"
+    },
+    {
+      "label": 60,
+      "name": "TableTennisShot",
+      "split": "train"
+    },
+    {
+      "label": 61,
+      "name": "TaiChi",
+      "split": "train"
+    },
+    {
+      "label": 62,
+      "name": "ThrowDiscus",
+      "split": "train"
+    },
+    {
+      "label": 63,
+      "name": "TrampolineJumping",
+      "split": "train"
+    },
+    {
+      "label": 64,
+      "name": "Typing",
+      "split": "train"
+    },
+    {
+      "label": 65,
+      "name": "UnevenBars",
+      "split": "train"
+    },
+    {
+      "label": 66,
+      "name": "WalkingWithDog",
+      "split": "train"
+    },
+    {
+      "label": 67,
+      "name": "WallPushups",
+      "split": "train"
+    },
+    {
+      "label": 68,
+      "name": "WritingOnBoard",
+      "split": "train"
+    },
+    {
+      "label": 69,
+      "name": "YoYo",
+      "split": "train"
+    },
+    {
+      "label": 70,
+      "name": "ApplyLipstick",
+      "split": "val"
+    },
+    {
+      "label": 71,
+      "name": "CricketShot",
+      "split": "val"
+    },
+    {
+      "label": 72,
+      "name": "HammerThrow",
+      "split": "val"
+    },
+    {
+      "label": 73,
+      "name": "HandstandPushups",
+      "split": "val"
+    },
+    {
+      "label": 74,
+      "name": "HighJump",
+      "split": "val"
+    },
+    {
+      "label": 75,
+      "name": "HorseRiding",
+      "split": "val"
+    },
+    {
+      "label": 76,
+      "name": "PlayingDaf",
+      "split": "val"
+    },
+    {
+      "label": 77,
+      "name": "PlayingGuitar",
+      "split": "val"
+    },
+    {
+      "label": 78,
+      "name": "Shotput",
+      "split": "val"
+    },
+    {
+      "label": 79,
+      "name": "SkateBoarding",
+      "split": "val"
+    },
+    {
+      "label": 80,
+      "name": "BlowingCandles",
+      "split": "test"
+    },
+    {
+      "label": 81,
+      "name": "CleanAndJerk",
+      "split": "test"
+    },
+    {
+      "label": 82,
+      "name": "CliffDiving",
+      "split": "test"
+    },
+    {
+      "label": 83,
+      "name": "CuttingInKitchen",
+      "split": "test"
+    },
+    {
+      "label": 84,
+      "name": "Diving",
+      "split": "test"
+    },
+    {
+      "label": 85,
+      "name": "FloorGymnastics",
+      "split": "test"
+    },
+    {
+      "label": 86,
+      "name": "GolfSwing",
+      "split": "test"
+    },
+    {
+      "label": 87,
+      "name": "HandstandWalking",
+      "split": "test"
+    },
+    {
+      "label": 88,
+      "name": "HorseRace",
+      "split": "test"
+    },
+    {
+      "label": 89,
+      "name": "IceDancing",
+      "split": "test"
+    },
+    {
+      "label": 90,
+      "name": "JumpRope",
+      "split": "test"
+    },
+    {
+      "label": 91,
+      "name": "PommelHorse",
+      "split": "test"
+    },
+    {
+      "label": 92,
+      "name": "Punch",
+      "split": "test"
+    },
+    {
+      "label": 93,
+      "name": "RockClimbingIndoor",
+      "split": "test"
+    },
+    {
+      "label": 94,
+      "name": "SalsaSpin",
+      "split": "test"
+    },
+    {
+      "label": 95,
+      "name": "Skiing",
+      "split": "test"
+    },
+    {
+      "label": 96,
+      "name": "SkyDiving",
+      "split": "test"
+    },
+    {
+      "label": 97,
+      "name": "StillRings",
+      "split": "test"
+    },
+    {
+      "label": 98,
+      "name": "Surfing",
+      "split": "test"
+    },
+    {
+      "label": 99,
+      "name": "TennisSwing",
+      "split": "test"
+    },
+    {
+      "label": 100,
+      "name": "VolleyballSpiking",
+      "split": "test"
+    }
+  ]
+}
